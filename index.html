@@ -1,1 +1,207 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cihan Cafe - VIP Dijital Menü</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
+        body { background-color: #0d0d0f; color: #ffffff; max-width: 500px; margin: 0 auto; padding-bottom: 70px; }
+        
+        /* Header */
+        .brand-header { text-align: center; padding: 30px 15px 20px; background: linear-gradient(180deg, #18181c 0%, #0d0d0f 100%); border-bottom: 1px solid rgba(197, 160, 89, 0.3); }
+        .brand-logo { font-size: 32pt; color: #c5a059; margin-bottom: 5px; }
+        .brand-name { font-size: 20pt; font-weight: 800; letter-spacing: 4px; color: #fff; }
+        .brand-tagline { color: #c5a059; font-size: 8pt; letter-spacing: 3px; text-transform: uppercase; margin-top: 4px; }
+        
+        /* Banner Kampanya */
+        .promo-card { background: linear-gradient(135deg, #251e13 0%, #12100d 100%); border: 1px solid #8c6d33; margin: 15px; padding: 12px 15px; border-radius: 12px; }
+        .promo-badge { background: #c5a059; color: #000; font-weight: bold; font-size: 7.5pt; padding: 2px 8px; border-radius: 10px; display: inline-block; text-transform: uppercase; margin-bottom: 6px; }
+        .promo-title { font-size: 11pt; font-weight: bold; color: #fff; }
+        .promo-desc { font-size: 8.5pt; color: #a1a1aa; margin-top: 2px; }
+        .promo-price { color: #c5a059; font-weight: bold; font-size: 11pt; margin-top: 4px; }
+
+        /* Kategori Başlıkları */
+        .category-title { color: #c5a059; font-size: 11pt; font-weight: 700; letter-spacing: 2px; padding: 20px 15px 8px; text-transform: uppercase; border-bottom: 1px dashed rgba(197, 160, 89, 0.2); margin-bottom: 10px; }
+
+        /* Ürün Kartı */
+        .product-card { display: flex; background: #141417; margin: 0 15px 10px; border-radius: 12px; padding: 10px; border: 1px solid rgba(255,255,255,0.05); align-items: center; }
+        .product-img { width: 65px; height: 65px; border-radius: 10px; object-fit: cover; flex-shrink: 0; }
+        .product-details { flex: 1; padding-left: 12px; padding-right: 8px; }
+        .product-title { font-size: 10.5pt; font-weight: 600; color: #ffffff; }
+        .product-desc { font-size: 8pt; color: #8e8e93; margin-top: 3px; line-height: 1.3; }
+        .product-price { font-size: 10.5pt; font-weight: 700; color: #c5a059; white-space: nowrap; }
+
+        /* Bilgi & Kampanya Kutusu */
+        .info-box { background: #141417; border: 1px solid rgba(197, 160, 89, 0.2); margin: 15px; padding: 15px; border-radius: 12px; }
+        .info-title { color: #c5a059; font-size: 10pt; font-weight: bold; margin-bottom: 6px; }
+        .info-text { font-size: 8.5pt; color: #a1a1aa; line-height: 1.4; }
+
+        /* Bottom Nav */
+        .bottom-nav { position: fixed; bottom: 0; left: 50%; transform: translateX(-50%); width: 100%; max-width: 500px; background: #101012; border-top: 1px solid rgba(197, 160, 89, 0.3); display: flex; justify-content: space-around; padding: 10px 0; }
+        .nav-btn { color: #8e8e93; font-size: 8pt; text-decoration: none; text-align: center; }
+        .nav-btn.active { color: #c5a059; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <!-- ÜST MARKA ALANI -->
+    <div class="brand-header">
+        <div class="brand-logo">☕</div>
+        <div class="brand-name">CİHAN CAFE</div>
+        <div class="brand-tagline">Craft Coffee & Bakery</div>
+    </div>
+
+    <!-- KAMPANYA VE ÖNE ÇIKANLAR -->
+    <div class="promo-card">
+        <span class="promo-badge">Günün Önerisi</span>
+        <div class="promo-title">Ice Latte + Cookie Menü</div>
+        <div class="promo-desc">Serinletici Ice Latte ve taze çikolatalı Cookie ikilisi.</div>
+        <div class="promo-price">120 ₺ <span style="text-decoration:line-through; color:#71717a; font-size:9pt; margin-left:5px;">140 ₺</span></div>
+    </div>
+
+    <!-- 1. ESPRESSO ÇEŞİTLERİ -->
+    <div class="category-title">☕ ESPRESSO ÇEŞİTLERİ</div>
+
+    <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?w=150" class="product-img" alt="Espresso">
+        <div class="product-details">
+            <div class="product-title">Espresso</div>
+            <div class="product-desc">Yoğun ve karakteristik gerçek espresso.</div>
+        </div>
+        <div class="product-price">70 ₺</div>
+    </div>
+
+    <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=150" class="product-img" alt="Americano">
+        <div class="product-details">
+            <div class="product-title">Americano</div>
+            <div class="product-desc">Espresso'nun sıcak su ile dengeli uyumu.</div>
+        </div>
+        <div class="product-price">80 ₺</div>
+    </div>
+
+    <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1534778101976-62847782c213?w=150" class="product-img" alt="Cappuccino">
+        <div class="product-details">
+            <div class="product-title">Cappuccino</div>
+            <div class="product-desc">Espresso, sıcak süt ve kadifemsi süt köpüğü.</div>
+        </div>
+        <div class="product-price">95 ₺</div>
+    </div>
+
+    <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=150" class="product-img" alt="Caffè Latte">
+        <div class="product-details">
+            <div class="product-title">Caffè Latte</div>
+            <div class="product-desc">Espresso ve sıcak sütün yumuşak buluşması.</div>
+        </div>
+        <div class="product-price">100 ₺</div>
+    </div>
+
+    <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1577968897966-3d4325b36b61?w=150" class="product-img" alt="Flat White">
+        <div class="product-details">
+            <div class="product-title">Flat White</div>
+            <div class="product-desc">İpeksi süt dokusu ve çift shot sert espresso.</div>
+        </div>
+        <div class="product-price">100 ₺</div>
+    </div>
+
+    <!-- 2. DEMLEME ÇEŞİTLERİ -->
+    <div class="category-title">🧊 DEMLEME ÇEŞİTLERİ</div>
+
+    <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=150" class="product-img" alt="Cold Brew">
+        <div class="product-details">
+            <div class="product-title">Cold Brew</div>
+            <div class="product-desc">24 saat soğuk demlenmiş ferahlatıcı lezzet.</div>
+        </div>
+        <div class="product-price">110 ₺</div>
+    </div>
+
+    <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=150" class="product-img" alt="V60">
+        <div class="product-details">
+            <div class="product-title">V60</div>
+            <div class="product-desc">Manuel demleme, aromatik ve berrak tat.</div>
+        </div>
+        <div class="product-price">120 ₺</div>
+    </div>
+
+    <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=150" class="product-img" alt="Chemex">
+        <div class="product-details">
+            <div class="product-title">Chemex</div>
+            <div class="product-desc">Zarif filtreleme, pürüzsüz ve dengeli gövde.</div>
+        </div>
+        <div class="product-price">130 ₺</div>
+    </div>
+
+    <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=150" class="product-img" alt="French Press">
+        <div class="product-details">
+            <div class="product-title">French Press</div>
+            <div class="product-desc">Yoğun gövde ve doygun kahve aroması.</div>
+        </div>
+        <div class="product-price">110 ₺</div>
+    </div>
+
+    <!-- 3. TATLILAR -->
+    <div class="category-title">🍰 GURME TATLILAR</div>
+
+    <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1533134242443-d4fd215305ad?w=150" class="product-img" alt="San Sebastian">
+        <div class="product-details">
+            <div class="product-title">San Sebastian Cheesecake</div>
+            <div class="product-desc">Karamelize dış dokusu ve kremsi içiyle efsane.</div>
+        </div>
+        <div class="product-price">120 ₺</div>
+    </div>
+
+    <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=150" class="product-img" alt="Brownie">
+        <div class="product-details">
+            <div class="product-title">Çikolatalı Brownie</div>
+            <div class="product-desc">Belçika çikolatası ile hazırlanan yoğun lezzet.</div>
+        </div>
+        <div class="product-price">95 ₺</div>
+    </div>
+
+    <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=150" class="product-img" alt="Cookie">
+        <div class="product-details">
+            <div class="product-title">Çikolatalı Cookie</div>
+            <div class="product-desc">Dışı çıtır, içi yumuşacık ev yapımı kurabiye.</div>
+        </div>
+        <div class="product-price">60 ₺</div>
+    </div>
+
+    <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=150" class="product-img" alt="Croissant">
+        <div class="product-details">
+            <div class="product-title">Taze Kruvasan</div>
+            <div class="product-desc">Fransız tereyağının en katmanlı ve çıtır hali.</div>
+        </div>
+        <div class="product-price">70 ₺</div>
+    </div>
+
+    <!-- ÖZEL FIRSATLAR & DUYURULAR -->
+    <div class="info-box">
+        <div class="info-title">🎁 Özel Fırsatlar</div>
+        <div class="info-text">
+            • <strong>2 Al 1 Öde:</strong> Seçili soğuk içeceklerde her Salı geçerlidir.<br>
+            • <strong>Mutlu Saatler:</strong> Her gün 14:00 - 17:00 saatleri arasında tüm kahve çeşitlerinde %20 indirim!
+        </div>
+    </div>
+
+    <!-- ALT SABİT MENÜ -->
+    <div class="bottom-nav">
+        <a href="#" class="nav-btn active">☕ Menü</a>
+        <a href="#" class="nav-btn">⭐ Fırsatlar</a>
+        <a href="#" class="nav-btn">📍 İletişim</a>
+    </div>
+
+</body>
+</html>
 
